@@ -1,0 +1,17 @@
+github_username: your_github_username
+
+# Repositories to include (allowlist). Only notifications from these repos are fetched.
+repos:
+  - owner/repo-one
+  - owner/repo-two
+
+# API keys. These can also be set as environment variables instead:
+#   GITHUB_TOKEN, OPENAI_API_KEY
+# github_token: ghp_...
+# openai_api_key: sk-...
+
+# OpenAI model (optional, defaults to gpt-4o)
+# openai_model: gpt-4o
+
+# How many hours back to look (optional, defaults to 24)
+# hours: 24
